@@ -310,7 +310,7 @@ nifi-cluster/
 │   ├── docs/                        # Design documents
 │   └── tasks/                       # Task tracking
 │
-├── CLAUDE.md                        # Project instructions for AI
+├── AGENTS.md                        # Project instructions for AI
 └── README.md                        # This file
 ```
 
@@ -1120,7 +1120,7 @@ echo "DOMAIN=ymbihq.local" >> .env
 
 ### Project Files
 
-- `CLAUDE.md` - Comprehensive project instructions for AI assistants
+- `AGENTS.md` - Comprehensive project instructions for AI assistants
 - `backlog/docs/` - Design documents and architecture decisions
 - `lib/` - Implementation scripts and utilities
 

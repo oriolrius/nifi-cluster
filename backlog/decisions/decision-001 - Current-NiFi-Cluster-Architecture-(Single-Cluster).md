@@ -276,7 +276,7 @@ nifi-cluster/
 ├── docker-compose.yml              # Service orchestration
 ├── .env                            # Environment variables
 ├── init-volumes.sh                 # Volume initialization
-├── CLAUDE.md                       # AI assistant instructions
+├── AGENTS.md                       # AI assistant instructions
 └── README.md                       # Documentation
 ```
 
@@ -753,7 +753,7 @@ https://localhost:30445/nifi-api/
 - Main README: `/home/oriol/miimetiq3/nifi-cluster/README.md`
 - Certificate Guide: `/home/oriol/miimetiq3/nifi-cluster/certs/README.md`
 - Configuration Guide: `/home/oriol/miimetiq3/nifi-cluster/conf/README.md`
-- AI Instructions: `/home/oriol/miimetiq3/nifi-cluster/CLAUDE.md`
+- AI Instructions: `/home/oriol/miimetiq3/nifi-cluster/AGENTS.md`
 
 **External Resources**:
 - Apache NiFi Docs: https://nifi.apache.org/docs.html
